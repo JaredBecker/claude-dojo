@@ -79,7 +79,7 @@ Built with vanilla JavaScript and a lot of cherry blossoms.
 
 <div align="center">
 
-<img src="assets/kitty.svg" width="70" alt="" />
+<img src="assets/kitty-badge.svg" width="90" alt="" />
 
 Made with ❤️ by some guy named Jared
 
