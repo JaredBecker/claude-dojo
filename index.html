@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ClaudeDojo — train to pass</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23EA8FAD'/%3E%3Cg transform='translate(14,14) scale(3)' fill='%23fff'%3E%3Cpath d='M3.2 4.2 Q12 5.6 20.8 4.2 L20.8 6 Q12 7.4 3.2 6 Z'/%3E%3Crect x='6.4' y='8.4' width='11.2' height='1.8' rx='0.5'/%3E%3Crect x='7' y='6' width='2.3' height='14' rx='0.6'/%3E%3Crect x='14.7' y='6' width='2.3' height='14' rx='0.6'/%3E%3C/g%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- painterly japanese landscape backdrop -->
+  <div class="scene" aria-hidden="true"></div>
+  <div class="scene-veil" aria-hidden="true"></div>
+
+  <!-- drifting sakura petals -->
+  <svg class="petals" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true" fill="#f4c4d4">
+    <path class="petal" d="M0,-6 C5,-4 5,4 0,7 C-5,4 -5,-4 0,-6 Z" style="--x:90px;  --sway:50px;  animation-duration:13s; animation-delay:-2s"/>
+    <path class="petal" d="M0,-6 C5,-4 5,4 0,7 C-5,4 -5,-4 0,-6 Z" style="--x:175px; --sway:-40px; animation-duration:16s; animation-delay:-7s"/>
+    <path class="petal" d="M0,-6 C5,-4 5,4 0,7 C-5,4 -5,-4 0,-6 Z" style="--x:250px; --sway:60px;  animation-duration:11s; animation-delay:-4s" fill="#f6d3de"/>
+    <path class="petal" d="M0,-6 C5,-4 5,4 0,7 C-5,4 -5,-4 0,-6 Z" style="--x:130px; --sway:-55px; animation-duration:15s; animation-delay:-10s"/>
+    <path class="petal" d="M0,-6 C5,-4 5,4 0,7 C-5,4 -5,-4 0,-6 Z" style="--x:330px; --sway:45px;  animation-duration:14s; animation-delay:-1s" fill="#f6d3de"/>
+    <path class="petal" d="M0,-6 C5,-4 5,4 0,7 C-5,4 -5,-4 0,-6 Z" style="--x:60px;  --sway:38px;  animation-duration:17s; animation-delay:-12s"/>
+    <path class="petal" d="M0,-6 C5,-4 5,4 0,7 C-5,4 -5,-4 0,-6 Z" style="--x:1520px;--sway:-50px; animation-duration:13s; animation-delay:-3s"/>
+    <path class="petal" d="M0,-6 C5,-4 5,4 0,7 C-5,4 -5,-4 0,-6 Z" style="--x:1430px;--sway:55px;  animation-duration:16s; animation-delay:-9s" fill="#f6d3de"/>
+    <path class="petal" d="M0,-6 C5,-4 5,4 0,7 C-5,4 -5,-4 0,-6 Z" style="--x:1350px;--sway:-45px; animation-duration:12s; animation-delay:-5s"/>
+    <path class="petal" d="M0,-6 C5,-4 5,4 0,7 C-5,4 -5,-4 0,-6 Z" style="--x:1480px;--sway:42px;  animation-duration:15s; animation-delay:-11s"/>
+    <path class="petal" d="M0,-6 C5,-4 5,4 0,7 C-5,4 -5,-4 0,-6 Z" style="--x:1270px;--sway:-58px; animation-duration:14s; animation-delay:-6s" fill="#f6d3de"/>
+    <path class="petal" d="M0,-6 C5,-4 5,4 0,7 C-5,4 -5,-4 0,-6 Z" style="--x:1555px;--sway:48px;  animation-duration:18s; animation-delay:-13s"/>
+    <path class="petal" d="M0,-6 C5,-4 5,4 0,7 C-5,4 -5,-4 0,-6 Z" style="--x:640px; --sway:-44px; animation-duration:19s; animation-delay:-8s"/>
+    <path class="petal" d="M0,-6 C5,-4 5,4 0,7 C-5,4 -5,-4 0,-6 Z" style="--x:980px; --sway:52px;  animation-duration:20s; animation-delay:-2s" fill="#f6d3de"/>
+    <path class="petal" d="M0,-6 C5,-4 5,4 0,7 C-5,4 -5,-4 0,-6 Z" style="--x:1140px;--sway:-40px; animation-duration:21s; animation-delay:-15s"/>
+    <path class="petal" d="M0,-6 C5,-4 5,4 0,7 C-5,4 -5,-4 0,-6 Z" style="--x:470px; --sway:46px;  animation-duration:18s; animation-delay:-9s"/>
+  </svg>
+
+  <!-- film grain on top -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- floating menu button (the only chrome) -->
+  <button class="hamburger" id="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="drawer">
+    <span></span><span></span><span></span>
+  </button>
+
+  <!-- slide-out navigation drawer -->
+  <div class="drawer-scrim" id="drawer-scrim" aria-hidden="true"></div>
+  <aside class="drawer" id="drawer" aria-hidden="true">
+    <a href="#dashboard" class="brand brand--drawer" data-nav>
+      <span class="brand__mark">
+        <svg class="brand__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M3.2 4.2 Q12 5.6 20.8 4.2 L20.8 6 Q12 7.4 3.2 6 Z"/>
+          <rect x="6.4" y="8.4" width="11.2" height="1.8" rx="0.5"/>
+          <rect x="7" y="6" width="2.3" height="14" rx="0.6"/>
+          <rect x="14.7" y="6" width="2.3" height="14" rx="0.6"/>
+        </svg>
+      </span>
+      <span class="brand__name">Claude<em>Dojo</em></span>
+    </a>
+
+    <nav class="drawer__nav">
+      <a href="#dashboard" data-nav class="nav__link">Dashboard</a>
+      <a href="#modules" data-nav class="nav__link">Modules</a>
+      <a href="#flashcards" data-nav class="nav__link">Flashcards</a>
+      <a href="#exam" data-nav class="nav__link">Mock Exam</a>
+    </nav>
+
+    <div class="player">
+      <div class="drawer__label">Now playing</div>
+      <div class="ticker" id="track-title"></div>
+      <div class="player__row">
+        <button class="player__play" id="music-toggle" aria-label="Play or pause">
+          <svg class="ico ico--play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+          <svg class="ico ico--pause" viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg>
+        </button>
+        <div class="player__time"><span id="music-time">0:00</span> / <span id="music-dur">—</span></div>
+      </div>
+      <div class="waveform" id="waveform" role="slider" aria-label="Seek through track" tabindex="0"></div>
+      <input id="music-input" class="music-input" type="text" inputmode="url" placeholder="Paste a YouTube link or ID" />
+    </div>
+
+    <button class="drawer__reset reset-btn">Reset progress</button>
+  </aside>
+
+  <!-- hidden youtube audio source -->
+  <div id="yt-player"></div>
+
+  <main id="app" class="app"><!-- views render here --></main>
+
+  <!-- belt-up celebration overlay -->
+  <div class="celebrate" id="celebrate" aria-hidden="true">
+    <div class="celebrate__card">
+      <div class="celebrate__belt"></div>
+      <h2 class="celebrate__title">Belt up!</h2>
+      <p class="celebrate__text"></p>
+      <button class="btn btn--ghost" id="celebrate-close">Keep training</button>
+    </div>
+    <canvas class="confetti" id="confetti"></canvas>
+  </div>
+
+  <!-- reset confirmation modal -->
+  <div class="modal" id="reset-modal" aria-hidden="true">
+    <div class="modal__card">
+      <h2 class="modal__title">Reset all progress?</h2>
+      <p class="modal__text">This wipes your studied sections, mastered flashcards, belt rank, and best score. It can't be undone.</p>
+      <div class="modal__actions">
+        <button class="btn btn--ghost" id="reset-cancel">Cancel</button>
+        <button class="btn btn--danger" id="reset-confirm">Reset everything</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer__card">
+      <span class="footer__made">Made with ❤️ by some guy named Jared
+        <img class="footer__cat" src="assets/kitty.svg?v=2" alt="" aria-hidden="true" />
+      </span>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/state.js"></script>
+  <script src="js/views-learn.js"></script>
+  <script src="js/views-drill.js"></script>
+  <script src="js/celebrate.js"></script>
+  <script src="js/router.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
